@@ -1,7 +1,7 @@
 # M5Stack Tab5 HMI package entry: defaults, packages, and external components.
 
 substitutions:
-  display_variant: ili9881c
+  display_variant: st7123
   ina226_address: "0x41"
   cpu_frequency: 360MHz
   ui_rotation: "0"
